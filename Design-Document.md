@@ -22,7 +22,6 @@ Tutor Model:
 Landing Page (index.hbs), Signup page (users/new.hbs), Login page (login.hbs), Tutors index (tutors/index.hbs), Tutors show (tutors/show.hbs), Reviews index (review/index.hbs), Add Review (review/new.hbs). 
 
 ![login.hbs](login.jpg)
-
 ## Routes
 [What routes will we need? What will they do?]
 Landing page (index.js), tutors.js (show, index, new, create, update, edit, delete?), users.js (Index, new, create, delete?), reviews.js (index, new, create, edit, update delete)
