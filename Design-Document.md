@@ -21,6 +21,7 @@ Tutor Model:
 [What custom views do we need to create? Include pictures of your prototypes/sketches!]
 Landing Page (index.hbs), Signup page (users/new.hbs), Login page (login.hbs), Tutors index (tutors/index.hbs), Tutors show (tutors/show.hbs), Reviews index (review/index.hbs), Add Review (review/new.hbs). 
 
+![login.hbs](login.jpg)
 
 ## Routes
 [What routes will we need? What will they do?]
